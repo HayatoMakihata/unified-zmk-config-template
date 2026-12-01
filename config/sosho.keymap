@@ -92,7 +92,7 @@ keymap {
             &kp LC(LS(S))  &kp Z   &kp X  &kp C  &kp V  &kp B                &kp N            &kp M  &kp COMMA  &kp DOT  &kp UNDER  &kp LA(LG(S))
             &kp LA(LC(Q))  &kp LA(LC(W))         &mo 1  &mt LCTRL SPACE      &mt LSHFT ENTER  &mo 2                      &kp BSPC   &kp DEL
         >;
-        sensor-bindings = <&ec_ms_l LS(TAB) TAB &ec_ms_r LA(LS(ESC)) LA(ESC)>;
+        sensor-bindings = <&inc_dec_kp TAB LS(TAB) &inc_dec_kp LA(ESC) LA(LS(ESC))>;
     };
 	
     layer_1 {
@@ -102,7 +102,7 @@ keymap {
             &trans  &kp LCTRL      &kp END   &kp K_APP  &kp PG_DN  &none           &kp KP_N0   &kp KP_N1  &kp KP_N2  &kp KP_N3  &none   &trans
             &trans  &trans                              &trans     &trans          &trans      &trans                           &trans  &trans
         >;
-        sensor-bindings = <&ec_ms_l LC(LEFT) LC(RIGHT)  &ec_ms_r LC(DOWN) LC(UP)>;
+        sensor-bindings = <&inc_dec_kp LC(RIGHT) LC(LEFT)  &inc_dec_kp LC(UP) LC(DOWN)>;
     };
 
     layer_2 {
@@ -112,7 +112,7 @@ keymap {
             &trans  &kp CARET  &kp TILDE  &kp PIPE   &kp AMPS  &kp PRCNT      &kp SQT    &kp LBKT  &kp RBKT  &kp FSLH  &kp BSLH   &trans
             &trans  &trans                           &trans    &trans         &trans     &trans                        &trans     &trans
         >;
-		sensor-bindings = <&inc_dec_kp SCRL_LEFT SCRL_RIGHT  &ec_ms_r SCRL_DOWN SCRL_UP>;
+		sensor-bindings = <&inc_dec_kp SCRL_RIGHT SCRL_LEFT  &inc_dec_kp SCRL_UP SCRL_DOWN>;
     };
 
     layer_3 {
@@ -122,7 +122,7 @@ keymap {
             &trans  &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4        &none   &kp F1  &kp F2  &kp F3  &kp F12  &trans
             &trans  &trans                                    &trans        &trans              &trans  &out OUT_BLE            &trans   &trans
         >;
-        sensor-bindings = <&inc_dec_kp C_VOL_DN C_VOL_UP  &ec_ms_r C_BRI_DN C_BRI_UP>;
+        sensor-bindings = <&inc_dec_kp C_VOL_DN C_VOL_UP  &inc_dec_kp C_BRI_UP C_BRI_DN>;
     };
     scroll {
         status = "reserved";
