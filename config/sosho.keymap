@@ -90,7 +90,7 @@ keymap {
             &kp ESC        &kp Q   &kp W  &kp E  &kp R  &kp T                &kp Y            &kp U  &kp I      &kp O    &kp P      &kp LGUI
             &kp TAB        &kp A   &kp S  &kp D  &kp F  &kp G                &kp H            &kp J  &kp K      &kp L    &kp MINUS  &kp LALT
             &kp LC(LS(S))  &kp Z   &kp X  &kp C  &kp V  &kp B                &kp N            &kp M  &kp COMMA  &kp DOT  &kp UNDER  &kp LA(LG(S))
-            &kp LA(LC(Q))  &kp LA(LC(W))         &mo 1  &mt SPACE LCTRL      &mt ENTER LSHFT  &mo 2                      &kp BSPC   &kp DEL
+            &kp LA(LC(Q))  &kp LA(LC(W))         &mo 1  &mt LCTRL SPACE      &mt LSHFT ENTER  &mo 2                      &kp BSPC   &kp DEL
         >;
         sensor-bindings = <&ec_ms_l LS(TAB) TAB &ec_ms_r LA(LS(ESC)) LA(ESC)>;
     };
