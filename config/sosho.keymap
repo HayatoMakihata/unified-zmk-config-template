@@ -89,10 +89,10 @@ keymap {
         bindings = <
             &kp ESC        &kp Q   &kp W  &kp E  &kp R  &kp T                &kp Y            &kp U  &kp I      &kp O    &kp P      &kp LGUI
             &kp TAB        &kp A   &kp S  &kp D  &kp F  &kp G                &kp H            &kp J  &kp K      &kp L    &kp MINUS  &kp LALT
-            &kp LC(LS(S))  &kp Z   &kp X  &kp C  &kp V  &kp B                &kp N            &kp M  &kp COMMA  &kp DOT  &kp UNDER  &kp LA(LG(S))
+            &kp LG(LS(S))  &kp Z   &kp X  &kp C  &kp V  &kp B                &kp N            &kp M  &kp COMMA  &kp DOT  &kp UNDER  &kp LA(LG(S))
             &kp LA(LC(Q))  &kp LA(LC(W))         &mo 1  &mt LCTRL SPACE      &mt LSHFT ENTER  &mo 2                      &kp BSPC   &kp DEL
         >;
-        sensor-bindings = <&inc_dec_kp TAB LS(TAB) &inc_dec_kp LA(ESC) LA(LS(ESC))>;
+        sensor-bindings = <&inc_dec_kp LS(TAB) TAB &inc_dec_kp LA(ESC) LA(LS(ESC))>;
     };
 	
     layer_1 {
@@ -122,7 +122,7 @@ keymap {
             &trans  &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4        &none   &kp F1  &kp F2  &kp F3  &kp F12  &trans
             &trans  &trans                                    &trans        &trans              &trans  &out OUT_BLE            &trans   &trans
         >;
-        sensor-bindings = <&inc_dec_kp C_VOL_DN C_VOL_UP  &inc_dec_kp C_BRI_UP C_BRI_DN>;
+        sensor-bindings = <&inc_dec_kp C_VOL_DN C_VOL_UP  &inc_dec_kp C_BRI_DN C_BRI_UP>;
     };
     scroll {
         status = "reserved";
