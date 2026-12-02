@@ -7,19 +7,6 @@
 #include <dt-bindings/zmk/pointing.h>
 #include <dt-bindings/zmk/outputs.h>
 
-/ {
-	behaviors {
-        ec_ms_l: ec_ms_h {
-            compatible = "zmk,behavior-encoder-mouse-scroll";
-            #sensor-binding-cells = <2>;
-        };
-        ec_ms_r: ec_ms_v {
-            compatible = "zmk,behavior-encoder-mouse-scroll";
-            #sensor-binding-cells = <2>;
-        };
-    };
-};
-
 // Hold-Tapの調整
 &mt {
     tapping-term-ms = <100>;
